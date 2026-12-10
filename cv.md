@@ -46,7 +46,7 @@ Combines deep technical expertise with an ownership mindset to align IT infrastr
 
 - **DBaaS Monitoring:** Maintained 99.9% uptime for business-critical Oracle DB services on Exadata supporting multiple ING units by implementing proactive monitoring with Open Telemetry, Prometheus and Grafana
 
-- **Azure DevOps & Automation:** hands-on experience utilizing Azure Boards for agile management, Azure Repos for version control, and Pipeline automation to streamline CI/CD workflows.
+- **Azure DevOps & ITSM Automation:** Hands-on experience with Azure Boards, Repos, and CI/CD pipelines, including ServiceNow API integration to automate change management and daily ITSM workflows.
 
 - **Infrastructure as Code:** Automated DBaaS provisioning processes using Ansible and Azure DevOps, reducing environment deployment time by 70% and eliminating manual configuration errors.
 
@@ -78,7 +78,7 @@ Combines deep technical expertise with an ownership mindset to align IT infrastr
 
 - **Databases:** Oracle DB, MySQL
 
-- **Methodologies:** Agile/Scrum, Stakeholder Management, Ownership Mindset
+- **Methodologies:** Agile/Scrum, ServiceNow, Stakeholder Management, Ownership Mindset
 
 <br>
 
