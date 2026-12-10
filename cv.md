@@ -62,9 +62,7 @@ Combines deep technical expertise with an ownership mindset to align IT infrastr
 
 **Web / System Administrator** / Entrepreneur / 2015 - 2019
 
-**Project Manager** / ISP Artnet / 2008 - 2015
-
-**Network Engineer** / ISP Artnet / 2006 - 2008
+**Network Engineer** / ISP Artnet / 2006 - 2015
 
 <br>
 
