@@ -68,7 +68,7 @@ Combines deep technical expertise with an ownership mindset to align IT infrastr
 
 <br>
 
-## Technical Skills
+## Technical Skills and Tools
 
 - **CI/CD & IaC:** Azure DevOps, Azure Cloud, Ansible, Bicep
 
@@ -79,6 +79,8 @@ Combines deep technical expertise with an ownership mindset to align IT infrastr
 - **Databases:** Oracle DB, MySQL
 
 - **Methodologies:** Agile/Scrum, ServiceNow, Stakeholder Management, Ownership Mindset
+
+- **Tools:** ServiceNow, Azure Boards, Confluence
 
 <br>
 
