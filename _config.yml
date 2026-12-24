@@ -18,4 +18,3 @@ exclude:
   - node_modules/
   - assets/templates/
   - assets/css/print-style.css
-  - dsmenov.github.io.code-workspace
