@@ -11,15 +11,22 @@ on:
       - '.github/workflows/generate-pdf.yml'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: generate-cv-pdf
+  cancel-in-progress: false
+
 jobs:
   generate-pdf:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - name: Checkout repository
+        uses: actions/checkout@v7
 
       - name: Install Dependencies
         run: |
@@ -39,16 +46,18 @@ jobs:
 
       - name: Verify and Commit
         run: |
-          if [ -f assets/pdf/DmytroSmenovCV.pdf ]; then
-            git config --global user.name "github-actions[bot]"
-            git config --global user.email "github-actions[bot]@users.noreply.github.com"
-            git add assets/pdf/DmytroSmenovCV.pdf
-            if git commit -m "chore: update CV PDF [skip ci]"; then
-              git push origin main
-            else
-              echo "No changes to commit"
-            fi
-          else
-            echo "Error: PDF not generated!"
+          if [ ! -s assets/pdf/DmytroSmenovCV.pdf ]; then
+            echo "Error: PDF not generated or empty!"
             exit 1
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/pdf/DmytroSmenovCV.pdf
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "chore: update CV PDF [skip ci]"
+            git push origin main
           fi

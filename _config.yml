@@ -1,5 +1,7 @@
 title: Dmytro Smenov - Personal Page
-description: Build from stardust and magic
+description: Built from stardust and magic
+url: "https://smenov.com"
+lang: en
 theme: # Leave blank for a true "from scratch" build
 remote_theme: # Also blank
 
@@ -10,3 +12,6 @@ exclude:
   - Gemfile.lock
   - .git/
   - node_modules/
+  - assets/templates/
+  - assets/css/print-style.css
+  - dsmenov.github.io.code-workspace
