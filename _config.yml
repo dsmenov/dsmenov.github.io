@@ -2,8 +2,12 @@ title: Dmytro Smenov - Personal Page
 description: Built from stardust and magic
 url: "https://smenov.com"
 lang: en
-theme: # Leave blank for a true "from scratch" build
-remote_theme: # Also blank
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 
 exclude:
   - vendor/
