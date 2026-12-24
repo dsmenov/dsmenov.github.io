@@ -19,5 +19,3 @@ exclude:
   - assets/templates/
   - assets/css/print-style.css
   - dsmenov.github.io.code-workspace
-  - wrangler.jsonc
-  - .wrangler/

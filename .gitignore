@@ -6,8 +6,5 @@ _site/
 .bundle/
 vendor/
 
-# Cloudflare Wrangler
-.wrangler/
-
 # VS Code
 dsmenov.github.io.code-workspace
