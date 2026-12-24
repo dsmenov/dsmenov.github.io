@@ -1,0 +1,15 @@
+{
+  "name": "dsmenov-github-io",
+  "compatibility_date": "2026-12-24",
+  "observability": {
+    "enabled": true
+  },
+  "build": {
+    "command": "JEKYLL_ENV=production bundle exec jekyll build"
+  },
+  "assets": {
+    "directory": "./_site",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
